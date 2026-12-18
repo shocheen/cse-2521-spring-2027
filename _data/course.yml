@@ -2,11 +2,11 @@ days: Tuesdays and Thursdays
 time: "2:20 p.m."
 location: TBD
 instructors:
-  - name: Sachin Kumar
-    photo: /assets/images/sachin.jpg
-    url: https://shocheen.github.io/
-    email: kumar.1145@osu.edu
   - name: Eric Fosler-Lussier
     photo: /assets/images/eric-fosler-lussier.jpg
     url: https://engineering.osu.edu/people/fosler-lussier.1
     email: fosler-lussier.1@osu.edu
+  - name: Sachin Kumar
+    photo: /assets/images/sachin.jpg
+    url: https://shocheen.github.io/
+    email: kumar.1145@osu.edu
