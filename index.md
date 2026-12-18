@@ -19,13 +19,15 @@ seo:
   <p>Our first class will meet on <strong><time datetime="2027-01-12">Tuesday, January 12, 2027</time></strong> at {{ site.data.course.time }}</p>
 </section>
 
-## Instructors
-
-{% for instructor in site.data.course.instructors %}[{{ instructor.name }}]({{ instructor.url }}){% unless forloop.last %} and {% endunless %}{% endfor %}
-
 ## Class meetings
 
 {% include meetings.md %}
 
 [Logistics]({{ '/logistics/' | relative_url }}){: .btn .mr-2 .mb-2 }
 [Schedule and lectures]({{ '/schedule/' | relative_url }}){: .btn .btn-primary .mb-2 }
+
+---
+
+## Instructors
+
+{% include instructors.html %}
