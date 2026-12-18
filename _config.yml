@@ -13,10 +13,6 @@ color_scheme: light
 permalink: pretty
 search_enabled: false
 heading_anchors: false
-nav_external_links:
-  - title: All courses
-    url: https://shocheen.github.io/teaching/
-    opens_in_new_tab: false
 
 exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, vendor]
 liquid:
