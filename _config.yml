@@ -1,0 +1,28 @@
+title: CSE 2521
+description: Building AI with AI
+semester: Spring 2027
+university: The Ohio State University
+author: Sachin Kumar
+repository: shocheen/cse-2521-spring-2027
+url: https://shocheen.github.io
+baseurl: /cse-2521-spring-2027
+logo: /assets/images/osu-2.png
+
+remote_theme: just-the-docs/just-the-docs@v0.8.2
+color_scheme: light
+permalink: pretty
+search_enabled: false
+heading_anchors: false
+nav_external_links:
+  - title: All courses
+    url: https://shocheen.github.io/teaching/
+    opens_in_new_tab: false
+
+exclude: [Gemfile, Gemfile.lock, LICENSE, README.md, vendor]
+liquid:
+  error_mode: strict
+  strict_filters: true
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-include-cache
